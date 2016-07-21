@@ -15,13 +15,13 @@ If your custom shape only consist of path elements, you could calculate each pat
 
 ``` html
 <svg width="100" height="100" xmlns="http://www.w3.org/2000/svg">
-  <path id="rect" d="M0 0 H 100 V 100 H 0 L 0 0"/>
+  <path id="shape" d="M0 0 H 100 V 100 H 0 L 0 0"/>
 </svg
 ```
 
 ``` javascript
 console.log(
-    document.getElementById( 'rect' )
+    document.getElementById( 'shape' )
         .getTotalLength()
 );
 ```
