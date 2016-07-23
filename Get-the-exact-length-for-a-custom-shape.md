@@ -36,4 +36,4 @@ Select the shape and select _Object_ in the _Document Info_ panel (make sure to 
 Image credit: [mark-heaps](https://forums.adobe.com/thread/1075271)
 
 # Multiple paths
-If you have multiple paths (or lines, polylines, polygons etc), you have to decide if you want to return the length of the longest path, the shortest, or something in between. Each resulting in different effects. [Se example on CodePen](http://codepen.io/sandstedt/pen/XKqXqR?editors=0010).
+If you have multiple paths (or lines, polylines, polygons etc), you have to decide if you want to return the length of the longest path, the shortest, or something in between. Each resulting in different effects. [See example on CodePen](http://codepen.io/sandstedt/pen/XKqXqR?editors=0010).
