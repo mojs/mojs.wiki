@@ -32,8 +32,7 @@ See on CodePen: http://codepen.io/sandstedt/pen/dXmmVN
 ## Adobe Illustrator
 Select the shape and select _Object_ in the _Document Info_ panel (make sure to have PX as measurement). If you have multiple objects, you could just select all and Illustrator will add the total length of them together. 
 
-![Image credit: mark-heaps](https://forums.adobe.com/servlet/JiveServlet/downloadImage/2-8788943-950393/900-824/Screen+Shot+2016-06-02+at+4.45.44+PM.png)
-Image credit: [mark-heaps](https://forums.adobe.com/thread/1075271)
+[[https://github.com/legomushroom/mojs/wiki/images/shape-length_illustrator.png | width = 480px ]]
 
 # Multiple paths
 If you have multiple paths (or lines, polylines, polygons etc), you have to decide if you want to return the length of the longest path, the shortest, or something in between. Each resulting in different effects. [See example on CodePen](http://codepen.io/sandstedt/pen/XKqXqR?editors=0010).
