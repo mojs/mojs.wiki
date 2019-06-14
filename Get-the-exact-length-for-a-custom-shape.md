@@ -1,4 +1,4 @@
-When you create a custom shape ([see tutorial Shape & Swirl](http://mojs.io/tutorials/shape/)) you can define it's length with the `getLength` method, - it is handy only if you want to use relative percent values for `strokeDasharray`/`strokeDashoffset` properties.
+When you create a custom shape ([see tutorial Shape & Swirl](http://https://mojs.github.io/tutorials/shape-swirl)) you can define it's length with the `getLength` method, - it is handy only if you want to use relative percent values for `strokeDasharray`/`strokeDashoffset` properties.
 
 ``` javascript
 /* ADD CUSTOM SHAPE */
