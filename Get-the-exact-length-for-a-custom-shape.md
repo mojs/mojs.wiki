@@ -1,4 +1,4 @@
-When you create a custom shape ([see tutorial Shape & Swirl](http://https://mojs.github.io/tutorials/shape-swirl)) you can define it's length with the `getLength` method, - it is handy only if you want to use relative percent values for `strokeDasharray`/`strokeDashoffset` properties.
+When you create a custom shape ([see tutorial Shape & Swirl](https://mojs.github.io/tutorials/shape-swirl)) you can define it's length with the `getLength` method, - it is handy only if you want to use relative percent values for `strokeDasharray`/`strokeDashoffset` properties.
 
 ``` javascript
 /* ADD CUSTOM SHAPE */
@@ -27,7 +27,7 @@ console.log(
 );
 ```
 
-See on CodePen: http://codepen.io/sandstedt/pen/dXmmVN
+See on CodePen: https://codepen.io/sandstedt/pen/dXmmVN
 
 ## Adobe Illustrator
 Select the shape and select _Object_ in the _Document Info_ panel (make sure to have PX as measurement). If you have multiple objects, you could just select all and Illustrator will add the total length of them together. 
@@ -35,4 +35,4 @@ Select the shape and select _Object_ in the _Document Info_ panel (make sure to 
 [[https://github.com/legomushroom/mojs/wiki/images/shape-length_illustrator.png | width = 480px ]]
 
 # Multiple paths
-If you have multiple paths (or lines, polylines, polygons etc), you have to decide if you want to return the length of the longest path, the shortest, or something in between. Each resulting in different effects. [See example on CodePen](http://codepen.io/sandstedt/pen/XKqXqR?editors=0010).
+If you have multiple paths (or lines, polylines, polygons etc), you have to decide if you want to return the length of the longest path, the shortest, or something in between. Each resulting in different effects. [See example on CodePen](https://codepen.io/sandstedt/pen/XKqXqR?editors=0010).
